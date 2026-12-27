@@ -41,6 +41,7 @@ class TranslatorActivity : AppCompatActivity() {
         english = MorseTranslator(loadSymbols(this, "morse_en.txt"))
         player = SignalPlayer(this)
 
+        findViewById<Button>(R.id.btnBack).setOnClickListener { finish() }
         findViewById<Button>(R.id.btnTranslate).setOnClickListener { translate() }
         findViewById<Button>(R.id.btnSound).setOnClickListener { playSound() }
         findViewById<Button>(R.id.btnVibration).setOnClickListener { vibrate() }

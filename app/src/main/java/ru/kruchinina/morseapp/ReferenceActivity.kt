@@ -1,6 +1,7 @@
 package ru.kruchinina.morseapp
 
 import android.os.Bundle
+import android.widget.Button
 import android.widget.ListView
 import android.widget.RadioGroup
 import android.widget.SimpleAdapter
@@ -23,6 +24,8 @@ class ReferenceActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+
+        findViewById<Button>(R.id.btnBack).setOnClickListener { finish() }
 
         player = SignalPlayer(this)
         lvSymbols = findViewById(R.id.lvSymbols)
