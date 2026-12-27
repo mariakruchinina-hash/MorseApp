@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Точка-тире</string>
+
+    <string name="main_title">Точка-тире</string>
+    <string name="main_code" translatable="false">-- --- .-. --.. .</string>
+    <string name="translator">Переводчик</string>
+    <string name="reference">Справочник</string>
+    <string name="about">Об авторе</string>
+
+    <string name="russian">Русский</string>
+    <string name="english">Английский</string>
+
+    <string name="input_hint">Текст или код Морзе</string>
+    <string name="input_help">Буквы кода разделяйте пробелом, слова знаком /</string>
+    <string name="translate">Перевести</string>
+    <string name="sound">Звук</string>
+    <string name="vibration">Вибрация</string>
+    <string name="stop">Стоп</string>
+
+    <string name="empty_input">Введите текст или код</string>
+    <string name="unknown_symbols">Нет в азбуке: %1$s</string>
+    <string name="unknown_codes">Знаком # отмечены коды, которых нет в азбуке</string>
+    <string name="nothing_to_play">Нечего воспроизводить</string>
+    <string name="no_vibrator">На этом устройстве нет вибрации</string>
+
+    <string name="reference_help">Нажмите на строку, чтобы услышать сигнал</string>
+
+    <string name="about_app">Приложение переводит текст в код Морзе и обратно, проигрывает сигнал звуком или вибрацией.</string>
+    <string name="about_author">Кручинина Мария Максимовна\nгруппа ОИСТ-311\nВГУВТ, Нижний Новгород</string>
+    <string name="about_course">Курсовая работа по дисциплине «Технологии и инструментальные средства программирования мобильных приложений», 2026</string>
+</resources>

@@ -1,0 +1,10 @@
+<resources>
+    <style name="Base.Theme.MorseApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/blue_light</item>
+        <item name="colorOnSecondaryContainer">@color/blue_dark</item>
+    </style>
+
+    <style name="Theme.MorseApp" parent="Base.Theme.MorseApp" />
+</resources>
